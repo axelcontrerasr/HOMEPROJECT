@@ -3,7 +3,7 @@ HOMEPROJECT
 Portal inmobiliario multiusuario que permite a clientes buscar propiedades, a propietarios/agencias publicar anuncios y a administradores gestionar la plataforma.
 Incluye funcionalidades de búsqueda, publicación, imágenes, reservas/contactos y panel de administración.
 
-![diagrama](./assets/img01.png)
+![diagrama](/img01.png)
 
 👥 Perfiles de usuario
 1. Cliente / Buscador
